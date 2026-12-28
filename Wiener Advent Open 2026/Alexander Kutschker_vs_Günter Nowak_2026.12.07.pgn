@@ -1,0 +1,21 @@
+[Event "Wiener Advent Open 2026"]
+[Site "Wien"]
+[Date "2026.12.07"]
+[Round "1"]
+[White "Alexander Kutschker"]
+[Black "Günter Nowak"]
+[Result "1-0"]
+[WhiteElo "1685"]
+[WhiteUrl ""]
+[WhiteCountry "AT"]
+[WhiteTitle ""]
+[TimeControl "90+30"]
+[Termination "Black resigns"]
+[Link "https://www.chess.com/analysis/collection/wiener-advent-open-2026-2V8k9fpXQ/2tQMbLWirz/games?move=48"]
+
+1. c4 Nf6 2. Nc3 e6 3. e4 d6 4. d4 Be7 5. f4 c5 6. d5 exd5 7. cxd5 a6 8. a4 O-O
+9. h3 Qe8 10. Bd3 Nfd7 11. Kf1 b5 12. axb5 Nb6 13. bxa6 c4 14. Bc2 Rxa6 15. Rxa6
+Bxa6 16. Be3 N8d7 17. Nf3 Bf6 18. Bd4 Bxd4 19. Qxd4 Nc5 20. e5 Qd8 21. Kf2 Qc7
+22. Re1 dxe5 23. fxe5 Nbd7 24. Qe4 Re8 25. Qxh7+ $3 {[%c_effect
+f2;square;f2;type;Winner;animated;true,h7;square;h7;type;Brilliant;persistent;true]}
+1-0

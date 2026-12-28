@@ -1,0 +1,34 @@
+[Event "Wiener Advent Open 2026"]
+[Site "Vienna"]
+[Date "2026.12.11"]
+[Round "5"]
+[White "Anna Benkoe"]
+[Black "Günter Nowak"]
+[Result "1/2-1/2"]
+[WhiteElo "1526"]
+[WhiteUrl ""]
+[WhiteCountry "AT"]
+[WhiteTitle ""]
+[TimeControl "90+30"]
+[Link "https://www.chess.com/analysis/collection/wiener-advent-open-2026-2V8k9fpXQ/55fEccYafg/games?move=85"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. Nf3 e6 7. Bd3 Bxd3 (7...
+Nf6 8. Bxg6 hxg6 9. Ne5 Nbd7) (7... Nd7 {deckt e5} 8. Bxg6 hxg6) 8. Qxd3 {Weiß
+hat nun drei entwickelte Figuren} 8... Nf6 9. Bf4 Bd6 10. Bxd6 Qxd6 11. Qb3 Nbd7
+12. Qxb7 O-O 13. O-O (13. Rb1 Rfb8 14. Qa6 Rb6 15. Qd3 Rab8 16. Qc3 Nd5) (13. b3
+Rfb8 14. Qa6 Qb4+ 15. Nd2 Qxd4 16. Rc1) 13... Rfb8 14. Qa6 Rxb2 15. Qd3 h6 {der
+Zug sollte Sg4 verhindern, aber ich weiß nicht mehr, die Gefahr, die isch sah}
+(15... Rab8 16. Ng5 h6 (16... Qb4 17. N3e4 h6 18. Nxf6+ Nxf6) 17. N3e4 Qe7
+(17... Nxe4 18. Nxe4) (17... Qb4 {selbst das wäre ungefähtrich für Schwarz}) 18.
+Nxf6+ {dies war vermutlich die Bedrohung, die ich sah, aber das ist nicht
+gefährlich} 18... Nxf6 (18... Qxf6 19. Qh7+ Kf8 20. Qh8+ Ke7 {das ist nicht
+gefährlich}) 19. Qh7+ {funktioniert nicht, wegen Sxh7}) 16. c4 Rab8 (16... Nc5
+17. Qa3) 17. c5 Qc7 (17... Nxc5 18. Qa3 Nce4 19. Qxd6 (19. Qxa7 Nxg3 20. hxg3)
+19... Nxd6) 18. Rfe1 Qa5 19. Re2 Rxe2 20. Qxe2 Qa3 21. Qc4 Nd5 22. Qc1 Qxc1+ 23.
+Rxc1 Rb2 24. a4 a5 25. Rc4 Rb1+ (25... Rb4 26. Rxb4 axb4 27. Nd2 Nc3 28. a5 Nb8)
+26. Nf1 Nb4 27. Nd2 Ra1 28. Nb3 Rxa4 29. Nxa5 Rxa5 30. Rxb4 Kf8 (30... e5 31.
+Nd2 (31. g3 exd4 32. Nd2) 31... Ra1+ 32. Nb1 (32. Nf1 exd4 33. Rxd4 Nxc5 34. Rc4
+Ra5) 32... exd4 33. Kf1 d3 34. Ke1 Nxc5 35. Kd2 Kf8 36. Kc3 Ke7 37. Kd4 Ne6+ 38.
+Kxd3 c5) 31. g3 e5 32. Nd2 exd4 33. Nb3 Rb5 34. Rxb5 cxb5 35. c6 Nb6 36. Nxd4 b4
+37. Kf1 Ke7 38. Ke2 Kd6 39. Kd3 Kc7 40. Kc2 Nd5 41. Kb3 g6 42. Kc4 Ne7 43. Kxb4
+Nxc6+ 1/2-1/2

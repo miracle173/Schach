@@ -1,0 +1,17 @@
+[Event "Wiener Advent Open 2026"]
+[Site "Vienna"]
+[Date "2026.12.12"]
+[Round "6"]
+[White "Günter Nowak"]
+[Black "Kacpar  Starski"]
+[Result "0-1"]
+[TimeControl "90+30"]
+[Link "https://www.chess.com/analysis/collection/wiener-advent-open-2026-2V8k9fpXQ/58d7YU2BLa/games?move=83"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. d5 Nbd7 8. Be3
+Ng4 9. Bg5 f6 10. Bh4 g5 11. Bg3 h5 12. h3 Nh6 13. Qc2 c5 14. O-O-O Qa5 15. Nd2
+h4 16. Bh2 a6 17. Nb3 Qc7 18. a3 Nb6 19. g3 hxg3 20. Bxg3 Bd7 21. h4 g4 22. f3
+f5 23. fxg4 fxg4 24. Rdf1 Na4 25. Bd1 Nxc3 26. Qxc3 b5 27. Be2 b4 28. axb4 cxb4
+29. Qxb4 Rfb8 30. Qc3 Rb7 31. Na1 Rab8 32. b3 Qc5 33. Bd1 a5 34. Kd2 Nf7 35. Bc2
+Bh6+ 36. Ke2 a4 37. bxa4 Rb4 38. Bf2 Qc7 39. c5 Bxa4 40. Rb1 Bb5+ 41. Bd3 Bxd3+
+42. Kxd3 Rxb1 {[%c_effect g8;square;g8;type;Winner;animated;true]} 0-1
