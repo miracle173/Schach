@@ -1,0 +1,16 @@
+[Event "Tschaturanga Herbst Cup 2026"]
+[Site "Vienna"]
+[Date "2026.11.16"]
+[Round "5"]
+[White "Günter Nowak"]
+[Black "Catalin-Alexandru Dreghici"]
+[Result "1-0"]
+[TimeControl "90+30"]
+[BlackElo "1510"]
+[Link "https://www.chess.com/analysis/collection/tschaturanga-herbst-cup-2026-uyDrHNj8/sBbzDHoti/games?move=40"]
+
+1. d4 e6 2. c4 h6 3. e4 Qh4 4. Bd3 b6 5. Nf3 Qd8 6. O-O d6 7. Nc3 Nc6 8. a3 e5
+9. d5 Nb8 10. Be3 Bg4 11. Be2 Ne7 12. Nd2 Bc8 13. f4 exf4 14. Bxf4 Rh7 15. e5
+Ng6 16. e6 fxe6 17. Bh5 Qf6 18. Be3 Qe5 19. Bxg6+ Ke7 20. Rf7+ Ke8 (20... Kd8
+21. Rxf8+ Ke7 22. Qf3 Qxe3+ (22... Qf5 23. Rxf5) 23. Qxe3) 21. Rf5+ {[%c_effect
+g1;square;g1;type;Winner;animated;true]} 1-0

@@ -1,0 +1,40 @@
+[Event "tschaturanga Herbst-Cup 2026"]
+[Site "Wien"]
+[Date "2026.10.12"]
+[Round "1"]
+[White "Georgios Lilis"]
+[Black "Günter Nowak"]
+[Result "0-1"]
+[ECO "C48"]
+[Termination "Matt"]
+[TimeControl "90+30"]
+[Link "https://www.chess.com/analysis/collection/tschaturanga-herbst-cup-2026-uyDrHNj8/5HFxjyh3ee/games?move=105"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 a6 (4... d6) (4... Nd4 5. Nxd4 (5. Nxe5
+Nxb5 6. Nxb5 Qe7) 5... exd4) 5. Bxc6 bxc6 (5... dxc6 6. Nxe5 Nxe4 7. Nxe4 Qd4 8.
+O-O Qxe5 9. d4 Qf5 10. Ng3) 6. Nxe5 Bc5 7. O-O Bb7 {da sonst nach d6 oder d5 der
+Bauer c6 ungedeckt ist und Sc6: droht} 8. d3 (8. d4) 8... d6 9. Nf3 h6 {um Lg5
+zu verhindern} 10. Bd2 O-O 11. Qe2 Re8 12. Be3 Ba7 13. Bxa7 Rxa7 {bereitet
+Ta2-e2 vor. Der Turm ist aber nicht gedeckt, kann also mit De3 b3droht werden.
+Dann aber eventuell Da8 (sieht aber schlecht aus)} 14. Qd2 c5 {wir versuchen die
+schwarzen Felder mit Bauern, die Weißen durch den Läufer zu beherrschen} 15. b3
+Nd7 {um Se5 durchzuführen. Das könnte auch durch Sg4 geschehen, das vielleicht
+besser wäre} 16. Rfe1 {oder war es Tar1 $2 ich denke nicht.} 16... Ne5 17. Nxe5
+Rxe5 {Ich will keinen isolierten Doppelbauern.} 18. Re3 c6 {Dg5 würde den Te3
+kurzfristig fesseln, aber was brächte das $2} 19. Rg3 (19. f4) 19... Rg5 {dies
+könnte ebenfalls die Bauern auf schwarze Felder bringen, wie man sehen wird} 20.
+Rxg5 Qxg5 21. Qxg5 hxg5 22. Re1 f6 {bereitet die Wanderung des Königs in die
+Mitte vor} 23. Ne2 Kf7 24. Ng3 g6 {nimmt dem Springer Felder} 25. c3 Bc8 26. d4
+cxd4 27. cxd4 a5 28. d5 cxd5 29. exd5 Re7 {nach Tc1 Lb2, dann ist c5 bis c8
+abgedeckt} 30. Rxe7+ Kxe7 {Bauer d5 kann nicht gehalten werden} 31. Kf1 Bb7 32.
+Ne4 {da wäre wohl Se2 besser gewesen} 32... Bxd5 33. Nc3 Bc6 {blockiert vier
+Felder des Springers} 34. Ke2 $4 {[%c_effect
+e2;square;e2;type;Blunder;persistent;true] stellt Bauer g2 ein} 34... Bxg2 35.
+Kd3 Bc6 {die Felder a4-b4-b5-c5-d5-e5-f5f6f4-f3 sind für den weißen König
+blockiert} 36. Kc4 Ke6 37. Na4 {Jetzt gewinnt Schwarz leicht} 37... d5+ {Gewinnt
+noch ein Tempo} 38. Kc3 Bxa4 39. bxa4 Ke5 40. Kd3 g4 {verhindert h3 und auch f3}
+41. Ke3 d4+ 42. Kd3 Kd5 43. a3 f5 44. Ke2 Ke4 45. Kd2 f4 46. Ke2 d3+ 47. Kd2 Kd4
+48. Kd1 Kc3 49. Kc1 d2+ 50. Kd1 {sobald Weiß in Zugzwang ist, muss er Ke7
+spielen und Schwarz kann mit Kc2,d2-d1 den Bauern in eine Dame verwandeln} 50...
+f3 51. h3 g3 {nicht g3xh2 und patt} 52. h4 g2 53. h5 g1=Q# {Time remaining 50' -
+20'} 0-1

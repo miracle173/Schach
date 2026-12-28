@@ -1,0 +1,42 @@
+[Event "Tschaturanga Herbst Cup 2026"]
+[Site "Wien"]
+[Date "2026.11.23"]
+[Round "6"]
+[White "Leopold Pfeifer"]
+[Black "Günter Nowak"]
+[Result "*"]
+[TimeControl "90+30"]
+[WhiteElo "1583"]
+[WhiteUrl ""]
+[WhiteCountry "AT"]
+[WhiteTitle ""]
+[Link "https://www.chess.com/analysis/collection/tschaturanga-herbst-cup-2026-uyDrHNj8/4XxK8rrwpz/games?move=91"]
+
+1. d4 d5 2. Nf3 Nf6 3. e3 Bg4 4. Be2 Nbd7 5. Nbd2 e6 6. a3 c5 7. c4 cxd4 8. Nxd4
+Bxe2 9. Qxe2 Be7 10. N2f3 O-O 11. cxd5 Nxd5 12. O-O Rc8 13. Bd2 Qb6 14. Qb5 Qxb5
+15. Nxb5 a6 16. Nbd4 (16. Nbd4 Nc5 {-0.36}) 16... N7f6 17. Rfc1 Ne4 18. Rxc8
+Rxc8 19. Rc1 Rxc1+ 20. Bxc1 Nc5 21. Bd2 Nf6 (21... Bf6) 22. Bb4 Bd6 23. Bxc5
+Bxc5 {Nach dem Tausch des weißen Läufers gegen den schwarzen Springer, habe ich
+folgende Überlegung gemacht. Bei einem Endspiel mit Bauern auf beiden Flanken
+ist der Läufer dem Springer überlegen, da der Läufer. im Gegensatz zum Springer
+auf beiden Flanken gleichzeitig Wirken kann bzw. schnell zwischen den beiden
+Seiten hin und her wechseln kann. Ein Abtausch zweier Springer wäre also
+wünschenswert.} 24. a4 Nd5 25. Nc2 Nb4 26. Nxb4 Bxb4 {der erwünschte Abtausch,
+nicht erzwungen, sondern von Weiß freiwillig eingeleitet.} 27. Ne5 Kf8 28. Kf1
+Ke7 29. h3 f6 30. Nd3 Bd6 {dieser Läufer blockiert nun den Springer} 31. e4 Kd7
+32. Ke2 h5 {auf beiden Flügeln sollten Aktivitäten sein, damit ich den Vorteil
+des Läufers gegenüber dem Springer ausnutzen kann.} 33. f3 Kc6 34. Kd2 f5 35.
+exf5 exf5 36. g4 {laut Engine von -0.3 auf -4.0. Der nachfolgende Abtausch lässt
+einen ungedeckten Bauern zurück. Der ist wesentlich leichter zu Attackiren als
+die vorhandenen drei Bauern.} 36... hxg4 37. hxg4 fxg4 38. fxg4 (38. fxg4 Kd5
+{-2.40}) 38... a5 {nun geht die Engine von -4.0 zurück auf -0.3. Mein Gedanke
+war, die Bauern zuerst auf schwarze Felder zu bringen, wo sie einerseits den
+Springer weiter blockieren, andrerseits leicht gedeckt werden können.} (38...
+Kd5 $3 {[%c_effect d5;square;d5;type;Brilliant;persistent;true] das war letztlich
+der schwarze Plan}) 39. Ke3 Kd5 40. b3 {die Engine sieht das nun als
+ausgeglichen an} 40... g5 41. Ne1 Bf4+ 42. Kd3 Bg3 43. Nc2 Bf2 44. Ne3+ $4
+{[%c_effect e3;square;e3;type;Blunder;persistent;true]} 44... Ke5 $4 {[%c_effect
+e5;square;e5;type;Blunder;persistent;true] vermutlich, ab hier keine
+Aufzeichnung  vorhanden} (44... Bxe3 45. Kxe3 Ke5 46. Kf3 Kd4 47. Kf2 Kd3 48.
+Kf3 Kd4) 45. Nc4+ Kf4 46. Nxa5 {weiß bietet remis, schwarz akzeptiert, Zeitnot}
+46... b6 *
